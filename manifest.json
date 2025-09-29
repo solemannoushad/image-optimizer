@@ -1,0 +1,530 @@
+{
+  "sm-1": {
+    "avif": [
+      "/images/sm-1-640w.avif 640w",
+      "/images/sm-1-750w.avif 750w",
+      "/images/sm-1-828w.avif 828w",
+      "/images/sm-1-1080w.avif 1080w",
+      "/images/sm-1-1200w.avif 1200w",
+      "/images/sm-1-1920w.avif 1920w",
+      "/images/sm-1-2048w.avif 2048w",
+      "/images/sm-1-3840w.avif 3840w"
+    ],
+    "webp": [
+      "/images/sm-1-640w.webp 640w",
+      "/images/sm-1-750w.webp 750w",
+      "/images/sm-1-828w.webp 828w",
+      "/images/sm-1-1080w.webp 1080w",
+      "/images/sm-1-1200w.webp 1200w",
+      "/images/sm-1-1920w.webp 1920w",
+      "/images/sm-1-2048w.webp 2048w",
+      "/images/sm-1-3840w.webp 3840w"
+    ],
+    "jpg": [
+      "/images/sm-1-640w.jpg 640w",
+      "/images/sm-1-750w.jpg 750w",
+      "/images/sm-1-828w.jpg 828w",
+      "/images/sm-1-1080w.jpg 1080w",
+      "/images/sm-1-1200w.jpg 1200w",
+      "/images/sm-1-1920w.jpg 1920w",
+      "/images/sm-1-2048w.jpg 2048w",
+      "/images/sm-1-3840w.jpg 3840w"
+    ],
+    "default": "/images/sm-1-1080w.jpg"
+  },
+  "sm-10": {
+    "avif": [
+      "/images/sm-10-640w.avif 640w",
+      "/images/sm-10-750w.avif 750w",
+      "/images/sm-10-828w.avif 828w",
+      "/images/sm-10-1080w.avif 1080w",
+      "/images/sm-10-1200w.avif 1200w",
+      "/images/sm-10-1920w.avif 1920w",
+      "/images/sm-10-2048w.avif 2048w",
+      "/images/sm-10-3840w.avif 3840w"
+    ],
+    "webp": [
+      "/images/sm-10-640w.webp 640w",
+      "/images/sm-10-750w.webp 750w",
+      "/images/sm-10-828w.webp 828w",
+      "/images/sm-10-1080w.webp 1080w",
+      "/images/sm-10-1200w.webp 1200w",
+      "/images/sm-10-1920w.webp 1920w",
+      "/images/sm-10-2048w.webp 2048w",
+      "/images/sm-10-3840w.webp 3840w"
+    ],
+    "jpg": [
+      "/images/sm-10-640w.jpg 640w",
+      "/images/sm-10-750w.jpg 750w",
+      "/images/sm-10-828w.jpg 828w",
+      "/images/sm-10-1080w.jpg 1080w",
+      "/images/sm-10-1200w.jpg 1200w",
+      "/images/sm-10-1920w.jpg 1920w",
+      "/images/sm-10-2048w.jpg 2048w",
+      "/images/sm-10-3840w.jpg 3840w"
+    ],
+    "default": "/images/sm-10-1080w.jpg"
+  },
+  "sm-11": {
+    "avif": [
+      "/images/sm-11-640w.avif 640w",
+      "/images/sm-11-750w.avif 750w",
+      "/images/sm-11-828w.avif 828w",
+      "/images/sm-11-1080w.avif 1080w",
+      "/images/sm-11-1200w.avif 1200w",
+      "/images/sm-11-1920w.avif 1920w",
+      "/images/sm-11-2048w.avif 2048w",
+      "/images/sm-11-3840w.avif 3840w"
+    ],
+    "webp": [
+      "/images/sm-11-640w.webp 640w",
+      "/images/sm-11-750w.webp 750w",
+      "/images/sm-11-828w.webp 828w",
+      "/images/sm-11-1080w.webp 1080w",
+      "/images/sm-11-1200w.webp 1200w",
+      "/images/sm-11-1920w.webp 1920w",
+      "/images/sm-11-2048w.webp 2048w",
+      "/images/sm-11-3840w.webp 3840w"
+    ],
+    "jpg": [
+      "/images/sm-11-640w.jpg 640w",
+      "/images/sm-11-750w.jpg 750w",
+      "/images/sm-11-828w.jpg 828w",
+      "/images/sm-11-1080w.jpg 1080w",
+      "/images/sm-11-1200w.jpg 1200w",
+      "/images/sm-11-1920w.jpg 1920w",
+      "/images/sm-11-2048w.jpg 2048w",
+      "/images/sm-11-3840w.jpg 3840w"
+    ],
+    "default": "/images/sm-11-1080w.jpg"
+  },
+  "sm-12": {
+    "avif": [
+      "/images/sm-12-640w.avif 640w",
+      "/images/sm-12-750w.avif 750w",
+      "/images/sm-12-828w.avif 828w",
+      "/images/sm-12-1080w.avif 1080w",
+      "/images/sm-12-1200w.avif 1200w",
+      "/images/sm-12-1920w.avif 1920w",
+      "/images/sm-12-2048w.avif 2048w",
+      "/images/sm-12-3840w.avif 3840w"
+    ],
+    "webp": [
+      "/images/sm-12-640w.webp 640w",
+      "/images/sm-12-750w.webp 750w",
+      "/images/sm-12-828w.webp 828w",
+      "/images/sm-12-1080w.webp 1080w",
+      "/images/sm-12-1200w.webp 1200w",
+      "/images/sm-12-1920w.webp 1920w",
+      "/images/sm-12-2048w.webp 2048w",
+      "/images/sm-12-3840w.webp 3840w"
+    ],
+    "jpg": [
+      "/images/sm-12-640w.jpg 640w",
+      "/images/sm-12-750w.jpg 750w",
+      "/images/sm-12-828w.jpg 828w",
+      "/images/sm-12-1080w.jpg 1080w",
+      "/images/sm-12-1200w.jpg 1200w",
+      "/images/sm-12-1920w.jpg 1920w",
+      "/images/sm-12-2048w.jpg 2048w",
+      "/images/sm-12-3840w.jpg 3840w"
+    ],
+    "default": "/images/sm-12-1080w.jpg"
+  },
+  "sm-13": {
+    "avif": [
+      "/images/sm-13-640w.avif 640w",
+      "/images/sm-13-750w.avif 750w",
+      "/images/sm-13-828w.avif 828w",
+      "/images/sm-13-1080w.avif 1080w",
+      "/images/sm-13-1200w.avif 1200w",
+      "/images/sm-13-1920w.avif 1920w",
+      "/images/sm-13-2048w.avif 2048w",
+      "/images/sm-13-3840w.avif 3840w"
+    ],
+    "webp": [
+      "/images/sm-13-640w.webp 640w",
+      "/images/sm-13-750w.webp 750w",
+      "/images/sm-13-828w.webp 828w",
+      "/images/sm-13-1080w.webp 1080w",
+      "/images/sm-13-1200w.webp 1200w",
+      "/images/sm-13-1920w.webp 1920w",
+      "/images/sm-13-2048w.webp 2048w",
+      "/images/sm-13-3840w.webp 3840w"
+    ],
+    "jpg": [
+      "/images/sm-13-640w.jpg 640w",
+      "/images/sm-13-750w.jpg 750w",
+      "/images/sm-13-828w.jpg 828w",
+      "/images/sm-13-1080w.jpg 1080w",
+      "/images/sm-13-1200w.jpg 1200w",
+      "/images/sm-13-1920w.jpg 1920w",
+      "/images/sm-13-2048w.jpg 2048w",
+      "/images/sm-13-3840w.jpg 3840w"
+    ],
+    "default": "/images/sm-13-1080w.jpg"
+  },
+  "sm-14": {
+    "avif": [
+      "/images/sm-14-640w.avif 640w",
+      "/images/sm-14-750w.avif 750w",
+      "/images/sm-14-828w.avif 828w",
+      "/images/sm-14-1080w.avif 1080w",
+      "/images/sm-14-1200w.avif 1200w",
+      "/images/sm-14-1920w.avif 1920w",
+      "/images/sm-14-2048w.avif 2048w",
+      "/images/sm-14-3840w.avif 3840w"
+    ],
+    "webp": [
+      "/images/sm-14-640w.webp 640w",
+      "/images/sm-14-750w.webp 750w",
+      "/images/sm-14-828w.webp 828w",
+      "/images/sm-14-1080w.webp 1080w",
+      "/images/sm-14-1200w.webp 1200w",
+      "/images/sm-14-1920w.webp 1920w",
+      "/images/sm-14-2048w.webp 2048w",
+      "/images/sm-14-3840w.webp 3840w"
+    ],
+    "jpg": [
+      "/images/sm-14-640w.jpg 640w",
+      "/images/sm-14-750w.jpg 750w",
+      "/images/sm-14-828w.jpg 828w",
+      "/images/sm-14-1080w.jpg 1080w",
+      "/images/sm-14-1200w.jpg 1200w",
+      "/images/sm-14-1920w.jpg 1920w",
+      "/images/sm-14-2048w.jpg 2048w",
+      "/images/sm-14-3840w.jpg 3840w"
+    ],
+    "default": "/images/sm-14-1080w.jpg"
+  },
+  "sm-15": {
+    "avif": [
+      "/images/sm-15-640w.avif 640w",
+      "/images/sm-15-750w.avif 750w",
+      "/images/sm-15-828w.avif 828w",
+      "/images/sm-15-1080w.avif 1080w",
+      "/images/sm-15-1200w.avif 1200w",
+      "/images/sm-15-1920w.avif 1920w",
+      "/images/sm-15-2048w.avif 2048w",
+      "/images/sm-15-3840w.avif 3840w"
+    ],
+    "webp": [
+      "/images/sm-15-640w.webp 640w",
+      "/images/sm-15-750w.webp 750w",
+      "/images/sm-15-828w.webp 828w",
+      "/images/sm-15-1080w.webp 1080w",
+      "/images/sm-15-1200w.webp 1200w",
+      "/images/sm-15-1920w.webp 1920w",
+      "/images/sm-15-2048w.webp 2048w",
+      "/images/sm-15-3840w.webp 3840w"
+    ],
+    "jpg": [
+      "/images/sm-15-640w.jpg 640w",
+      "/images/sm-15-750w.jpg 750w",
+      "/images/sm-15-828w.jpg 828w",
+      "/images/sm-15-1080w.jpg 1080w",
+      "/images/sm-15-1200w.jpg 1200w",
+      "/images/sm-15-1920w.jpg 1920w",
+      "/images/sm-15-2048w.jpg 2048w",
+      "/images/sm-15-3840w.jpg 3840w"
+    ],
+    "default": "/images/sm-15-1080w.jpg"
+  },
+  "sm-16": {
+    "avif": [
+      "/images/sm-16-640w.avif 640w",
+      "/images/sm-16-750w.avif 750w",
+      "/images/sm-16-828w.avif 828w",
+      "/images/sm-16-1080w.avif 1080w",
+      "/images/sm-16-1200w.avif 1200w",
+      "/images/sm-16-1920w.avif 1920w",
+      "/images/sm-16-2048w.avif 2048w",
+      "/images/sm-16-3840w.avif 3840w"
+    ],
+    "webp": [
+      "/images/sm-16-640w.webp 640w",
+      "/images/sm-16-750w.webp 750w",
+      "/images/sm-16-828w.webp 828w",
+      "/images/sm-16-1080w.webp 1080w",
+      "/images/sm-16-1200w.webp 1200w",
+      "/images/sm-16-1920w.webp 1920w",
+      "/images/sm-16-2048w.webp 2048w",
+      "/images/sm-16-3840w.webp 3840w"
+    ],
+    "jpg": [
+      "/images/sm-16-640w.jpg 640w",
+      "/images/sm-16-750w.jpg 750w",
+      "/images/sm-16-828w.jpg 828w",
+      "/images/sm-16-1080w.jpg 1080w",
+      "/images/sm-16-1200w.jpg 1200w",
+      "/images/sm-16-1920w.jpg 1920w",
+      "/images/sm-16-2048w.jpg 2048w",
+      "/images/sm-16-3840w.jpg 3840w"
+    ],
+    "default": "/images/sm-16-1080w.jpg"
+  },
+  "sm-2": {
+    "avif": [
+      "/images/sm-2-640w.avif 640w",
+      "/images/sm-2-750w.avif 750w",
+      "/images/sm-2-828w.avif 828w",
+      "/images/sm-2-1080w.avif 1080w",
+      "/images/sm-2-1200w.avif 1200w",
+      "/images/sm-2-1920w.avif 1920w",
+      "/images/sm-2-2048w.avif 2048w",
+      "/images/sm-2-3840w.avif 3840w"
+    ],
+    "webp": [
+      "/images/sm-2-640w.webp 640w",
+      "/images/sm-2-750w.webp 750w",
+      "/images/sm-2-828w.webp 828w",
+      "/images/sm-2-1080w.webp 1080w",
+      "/images/sm-2-1200w.webp 1200w",
+      "/images/sm-2-1920w.webp 1920w",
+      "/images/sm-2-2048w.webp 2048w",
+      "/images/sm-2-3840w.webp 3840w"
+    ],
+    "jpg": [
+      "/images/sm-2-640w.jpg 640w",
+      "/images/sm-2-750w.jpg 750w",
+      "/images/sm-2-828w.jpg 828w",
+      "/images/sm-2-1080w.jpg 1080w",
+      "/images/sm-2-1200w.jpg 1200w",
+      "/images/sm-2-1920w.jpg 1920w",
+      "/images/sm-2-2048w.jpg 2048w",
+      "/images/sm-2-3840w.jpg 3840w"
+    ],
+    "default": "/images/sm-2-1080w.jpg"
+  },
+  "sm-3": {
+    "avif": [
+      "/images/sm-3-640w.avif 640w",
+      "/images/sm-3-750w.avif 750w",
+      "/images/sm-3-828w.avif 828w",
+      "/images/sm-3-1080w.avif 1080w",
+      "/images/sm-3-1200w.avif 1200w",
+      "/images/sm-3-1920w.avif 1920w",
+      "/images/sm-3-2048w.avif 2048w",
+      "/images/sm-3-3840w.avif 3840w"
+    ],
+    "webp": [
+      "/images/sm-3-640w.webp 640w",
+      "/images/sm-3-750w.webp 750w",
+      "/images/sm-3-828w.webp 828w",
+      "/images/sm-3-1080w.webp 1080w",
+      "/images/sm-3-1200w.webp 1200w",
+      "/images/sm-3-1920w.webp 1920w",
+      "/images/sm-3-2048w.webp 2048w",
+      "/images/sm-3-3840w.webp 3840w"
+    ],
+    "jpg": [
+      "/images/sm-3-640w.jpg 640w",
+      "/images/sm-3-750w.jpg 750w",
+      "/images/sm-3-828w.jpg 828w",
+      "/images/sm-3-1080w.jpg 1080w",
+      "/images/sm-3-1200w.jpg 1200w",
+      "/images/sm-3-1920w.jpg 1920w",
+      "/images/sm-3-2048w.jpg 2048w",
+      "/images/sm-3-3840w.jpg 3840w"
+    ],
+    "default": "/images/sm-3-1080w.jpg"
+  },
+  "sm-4": {
+    "avif": [
+      "/images/sm-4-640w.avif 640w",
+      "/images/sm-4-750w.avif 750w",
+      "/images/sm-4-828w.avif 828w",
+      "/images/sm-4-1080w.avif 1080w",
+      "/images/sm-4-1200w.avif 1200w",
+      "/images/sm-4-1920w.avif 1920w",
+      "/images/sm-4-2048w.avif 2048w",
+      "/images/sm-4-3840w.avif 3840w"
+    ],
+    "webp": [
+      "/images/sm-4-640w.webp 640w",
+      "/images/sm-4-750w.webp 750w",
+      "/images/sm-4-828w.webp 828w",
+      "/images/sm-4-1080w.webp 1080w",
+      "/images/sm-4-1200w.webp 1200w",
+      "/images/sm-4-1920w.webp 1920w",
+      "/images/sm-4-2048w.webp 2048w",
+      "/images/sm-4-3840w.webp 3840w"
+    ],
+    "jpg": [
+      "/images/sm-4-640w.jpg 640w",
+      "/images/sm-4-750w.jpg 750w",
+      "/images/sm-4-828w.jpg 828w",
+      "/images/sm-4-1080w.jpg 1080w",
+      "/images/sm-4-1200w.jpg 1200w",
+      "/images/sm-4-1920w.jpg 1920w",
+      "/images/sm-4-2048w.jpg 2048w",
+      "/images/sm-4-3840w.jpg 3840w"
+    ],
+    "default": "/images/sm-4-1080w.jpg"
+  },
+  "sm-5": {
+    "avif": [
+      "/images/sm-5-640w.avif 640w",
+      "/images/sm-5-750w.avif 750w",
+      "/images/sm-5-828w.avif 828w",
+      "/images/sm-5-1080w.avif 1080w",
+      "/images/sm-5-1200w.avif 1200w",
+      "/images/sm-5-1920w.avif 1920w",
+      "/images/sm-5-2048w.avif 2048w",
+      "/images/sm-5-3840w.avif 3840w"
+    ],
+    "webp": [
+      "/images/sm-5-640w.webp 640w",
+      "/images/sm-5-750w.webp 750w",
+      "/images/sm-5-828w.webp 828w",
+      "/images/sm-5-1080w.webp 1080w",
+      "/images/sm-5-1200w.webp 1200w",
+      "/images/sm-5-1920w.webp 1920w",
+      "/images/sm-5-2048w.webp 2048w",
+      "/images/sm-5-3840w.webp 3840w"
+    ],
+    "jpg": [
+      "/images/sm-5-640w.jpg 640w",
+      "/images/sm-5-750w.jpg 750w",
+      "/images/sm-5-828w.jpg 828w",
+      "/images/sm-5-1080w.jpg 1080w",
+      "/images/sm-5-1200w.jpg 1200w",
+      "/images/sm-5-1920w.jpg 1920w",
+      "/images/sm-5-2048w.jpg 2048w",
+      "/images/sm-5-3840w.jpg 3840w"
+    ],
+    "default": "/images/sm-5-1080w.jpg"
+  },
+  "sm-6": {
+    "avif": [
+      "/images/sm-6-640w.avif 640w",
+      "/images/sm-6-750w.avif 750w",
+      "/images/sm-6-828w.avif 828w",
+      "/images/sm-6-1080w.avif 1080w",
+      "/images/sm-6-1200w.avif 1200w",
+      "/images/sm-6-1920w.avif 1920w",
+      "/images/sm-6-2048w.avif 2048w",
+      "/images/sm-6-3840w.avif 3840w"
+    ],
+    "webp": [
+      "/images/sm-6-640w.webp 640w",
+      "/images/sm-6-750w.webp 750w",
+      "/images/sm-6-828w.webp 828w",
+      "/images/sm-6-1080w.webp 1080w",
+      "/images/sm-6-1200w.webp 1200w",
+      "/images/sm-6-1920w.webp 1920w",
+      "/images/sm-6-2048w.webp 2048w",
+      "/images/sm-6-3840w.webp 3840w"
+    ],
+    "jpg": [
+      "/images/sm-6-640w.jpg 640w",
+      "/images/sm-6-750w.jpg 750w",
+      "/images/sm-6-828w.jpg 828w",
+      "/images/sm-6-1080w.jpg 1080w",
+      "/images/sm-6-1200w.jpg 1200w",
+      "/images/sm-6-1920w.jpg 1920w",
+      "/images/sm-6-2048w.jpg 2048w",
+      "/images/sm-6-3840w.jpg 3840w"
+    ],
+    "default": "/images/sm-6-1080w.jpg"
+  },
+  "sm-7": {
+    "avif": [
+      "/images/sm-7-640w.avif 640w",
+      "/images/sm-7-750w.avif 750w",
+      "/images/sm-7-828w.avif 828w",
+      "/images/sm-7-1080w.avif 1080w",
+      "/images/sm-7-1200w.avif 1200w",
+      "/images/sm-7-1920w.avif 1920w",
+      "/images/sm-7-2048w.avif 2048w",
+      "/images/sm-7-3840w.avif 3840w"
+    ],
+    "webp": [
+      "/images/sm-7-640w.webp 640w",
+      "/images/sm-7-750w.webp 750w",
+      "/images/sm-7-828w.webp 828w",
+      "/images/sm-7-1080w.webp 1080w",
+      "/images/sm-7-1200w.webp 1200w",
+      "/images/sm-7-1920w.webp 1920w",
+      "/images/sm-7-2048w.webp 2048w",
+      "/images/sm-7-3840w.webp 3840w"
+    ],
+    "jpg": [
+      "/images/sm-7-640w.jpg 640w",
+      "/images/sm-7-750w.jpg 750w",
+      "/images/sm-7-828w.jpg 828w",
+      "/images/sm-7-1080w.jpg 1080w",
+      "/images/sm-7-1200w.jpg 1200w",
+      "/images/sm-7-1920w.jpg 1920w",
+      "/images/sm-7-2048w.jpg 2048w",
+      "/images/sm-7-3840w.jpg 3840w"
+    ],
+    "default": "/images/sm-7-1080w.jpg"
+  },
+  "sm-8": {
+    "avif": [
+      "/images/sm-8-640w.avif 640w",
+      "/images/sm-8-750w.avif 750w",
+      "/images/sm-8-828w.avif 828w",
+      "/images/sm-8-1080w.avif 1080w",
+      "/images/sm-8-1200w.avif 1200w",
+      "/images/sm-8-1920w.avif 1920w",
+      "/images/sm-8-2048w.avif 2048w",
+      "/images/sm-8-3840w.avif 3840w"
+    ],
+    "webp": [
+      "/images/sm-8-640w.webp 640w",
+      "/images/sm-8-750w.webp 750w",
+      "/images/sm-8-828w.webp 828w",
+      "/images/sm-8-1080w.webp 1080w",
+      "/images/sm-8-1200w.webp 1200w",
+      "/images/sm-8-1920w.webp 1920w",
+      "/images/sm-8-2048w.webp 2048w",
+      "/images/sm-8-3840w.webp 3840w"
+    ],
+    "jpg": [
+      "/images/sm-8-640w.jpg 640w",
+      "/images/sm-8-750w.jpg 750w",
+      "/images/sm-8-828w.jpg 828w",
+      "/images/sm-8-1080w.jpg 1080w",
+      "/images/sm-8-1200w.jpg 1200w",
+      "/images/sm-8-1920w.jpg 1920w",
+      "/images/sm-8-2048w.jpg 2048w",
+      "/images/sm-8-3840w.jpg 3840w"
+    ],
+    "default": "/images/sm-8-1080w.jpg"
+  },
+  "sm-9": {
+    "avif": [
+      "/images/sm-9-640w.avif 640w",
+      "/images/sm-9-750w.avif 750w",
+      "/images/sm-9-828w.avif 828w",
+      "/images/sm-9-1080w.avif 1080w",
+      "/images/sm-9-1200w.avif 1200w",
+      "/images/sm-9-1920w.avif 1920w",
+      "/images/sm-9-2048w.avif 2048w",
+      "/images/sm-9-3840w.avif 3840w"
+    ],
+    "webp": [
+      "/images/sm-9-640w.webp 640w",
+      "/images/sm-9-750w.webp 750w",
+      "/images/sm-9-828w.webp 828w",
+      "/images/sm-9-1080w.webp 1080w",
+      "/images/sm-9-1200w.webp 1200w",
+      "/images/sm-9-1920w.webp 1920w",
+      "/images/sm-9-2048w.webp 2048w",
+      "/images/sm-9-3840w.webp 3840w"
+    ],
+    "jpg": [
+      "/images/sm-9-640w.jpg 640w",
+      "/images/sm-9-750w.jpg 750w",
+      "/images/sm-9-828w.jpg 828w",
+      "/images/sm-9-1080w.jpg 1080w",
+      "/images/sm-9-1200w.jpg 1200w",
+      "/images/sm-9-1920w.jpg 1920w",
+      "/images/sm-9-2048w.jpg 2048w",
+      "/images/sm-9-3840w.jpg 3840w"
+    ],
+    "default": "/images/sm-9-1080w.jpg"
+  }
+}

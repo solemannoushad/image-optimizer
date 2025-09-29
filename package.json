@@ -1,0 +1,19 @@
+{
+  "name": "image-optimiser",
+  "version": "1.0.0",
+  "description": "",
+  "main": "./src/optimize.js",
+  "scripts": {
+    "dev": "node ./optimize.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "fast-glob": "^3.3.3",
+    "fs-extra": "^11.3.2",
+    "path": "^0.12.7",
+    "sharp": "^0.34.4"
+  }
+}
